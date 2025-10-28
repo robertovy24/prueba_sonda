@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: com.sonda.service.BusquedaServiceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.003 s <<< FAILURE! - in com.sonda.service.BusquedaServiceTest
+archivoNoEncontrado  Time elapsed: 0 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.io.IOException to be thrown, but nothing was thrown.
+	at com.sonda.service.BusquedaServiceTest.archivoNoEncontrado(BusquedaServiceTest.java:87)
+
+buscarRegistroExistente  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at com.sonda.service.BusquedaServiceTest.buscarRegistroExistente(BusquedaServiceTest.java:66)
+
